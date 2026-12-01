@@ -1,13 +1,13 @@
 {
-  "generated": "2026-11-01T09:51:53.708Z",
+  "generated": "2026-12-01T20:04:23.779Z",
   "genera": {
     "Calochortus": {
-      "fetched": 157162,
-      "expected": 157894,
+      "fetched": 157370,
+      "expected": 158105,
       "failed": []
     }
   },
-  "totalRequests": 994,
-  "totalObs": 157162,
-  "durationMin": 23
+  "totalRequests": 997,
+  "totalObs": 157370,
+  "durationMin": 26
 }
